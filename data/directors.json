@@ -1,0 +1,787 @@
+{
+  "joseph losey": {
+    "qid": "Q269357",
+    "name": "Joseph Losey",
+    "birthYear": 1909,
+    "deathYear": 1984,
+    "description": "réalisateur, producteur et scénariste américain",
+    "bio": "Joseph Losey est un réalisateur, producteur et scénariste américain, né le 14 janvier 1909 à La Crosse (Wisconsin) et mort le 22 juin 1984 à Londres.",
+    "bioLang": "fr",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Joseph_Losey_1965.jpg/330px-Joseph_Losey_1965.jpg",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Joseph_Losey",
+    "wikidataUrl": "https://www.wikidata.org/wiki/Q269357",
+    "filmography": [
+      {
+        "qid": "Q95472092",
+        "title": "Pete Roleum and His Cousins",
+        "year": 1939
+      },
+      {
+        "qid": "Q21979577",
+        "title": "A Gun in His Hand",
+        "year": 1945
+      },
+      {
+        "qid": "Q2396738",
+        "title": "Le Garçon aux cheveux verts",
+        "year": 1948
+      },
+      {
+        "qid": "Q3125774",
+        "title": "Haines",
+        "year": 1950
+      },
+      {
+        "qid": "Q3034131",
+        "title": "La Grande Nuit",
+        "year": 1951
+      },
+      {
+        "qid": "Q3041083",
+        "title": "Le Rôdeur",
+        "year": 1951
+      },
+      {
+        "qid": "Q3273366",
+        "title": "M",
+        "year": 1951
+      },
+      {
+        "qid": "Q3796585",
+        "title": "Un homme à détruire",
+        "year": 1952
+      },
+      {
+        "qid": "Q3214019",
+        "title": "La bête s'éveille",
+        "year": 1954
+      },
+      {
+        "qid": "Q4658109",
+        "title": "A Man on the Beach",
+        "year": 1955
+      },
+      {
+        "qid": "Q7742377",
+        "title": "L'Étrangère intime",
+        "year": 1956
+      },
+      {
+        "qid": "Q2017651",
+        "title": "X l'Inconnu",
+        "year": 1956
+      },
+      {
+        "qid": "Q3517797",
+        "title": "Temps sans pitié",
+        "year": 1957
+      },
+      {
+        "qid": "Q3107558",
+        "title": "Gipsy",
+        "year": 1958
+      },
+      {
+        "qid": "Q3422731",
+        "title": "L'Enquête de l'inspecteur Morgan",
+        "year": 1959
+      },
+      {
+        "qid": "Q2176788",
+        "title": "Les Criminels",
+        "year": 1960
+      },
+      {
+        "qid": "Q1769236",
+        "title": "Les Damnés",
+        "year": 1961
+      },
+      {
+        "qid": "Q3061215",
+        "title": "Eva",
+        "year": 1962
+      },
+      {
+        "qid": "Q2264443",
+        "title": "The Servant",
+        "year": 1963
+      },
+      {
+        "qid": "Q1570277",
+        "title": "Pour l'exemple",
+        "year": 1964
+      },
+      {
+        "qid": "Q1751900",
+        "title": "Modesty Blaise",
+        "year": 1966
+      },
+      {
+        "qid": "Q339114",
+        "title": "Accident",
+        "year": 1967
+      },
+      {
+        "qid": "Q668569",
+        "title": "Boom",
+        "year": 1968
+      },
+      {
+        "qid": "Q1133266",
+        "title": "Cérémonie secrète",
+        "year": 1968
+      },
+      {
+        "qid": "Q1961894",
+        "title": "Deux Hommes en fuite",
+        "year": 1970
+      },
+      {
+        "qid": "Q664020",
+        "title": "Le Messager",
+        "year": 1971
+      },
+      {
+        "qid": "Q1961792",
+        "title": "L'Assassinat de Trotsky",
+        "year": 1972
+      },
+      {
+        "qid": "Q3279816",
+        "title": "Maison de poupée",
+        "year": 1973
+      },
+      {
+        "qid": "Q123304462",
+        "title": "Breaking Out Of The Doll's House",
+        "year": 1975
+      },
+      {
+        "qid": "Q3094738",
+        "title": "Galileo",
+        "year": 1975
+      },
+      {
+        "qid": "Q1219179",
+        "title": "Une Anglaise romantique",
+        "year": 1975
+      },
+      {
+        "qid": "Q648168",
+        "title": "Monsieur Klein",
+        "year": 1976
+      },
+      {
+        "qid": "Q2972767",
+        "title": "Les Routes du sud",
+        "year": 1978
+      },
+      {
+        "qid": "Q1056781",
+        "title": "Don Giovanni",
+        "year": 1979
+      },
+      {
+        "qid": "Q1306377",
+        "title": "La Truite",
+        "year": 1982
+      },
+      {
+        "qid": "Q3497758",
+        "title": "Steaming",
+        "year": 1985
+      },
+      {
+        "qid": "Q120358574",
+        "title": "Bertolt Brecht's Galileo",
+        "year": null
+      }
+    ],
+    "matchedBy": "film"
+  },
+  "guillermo del toro": {
+    "qid": "Q219124",
+    "name": "Guillermo del Toro",
+    "birthYear": 1964,
+    "deathYear": null,
+    "description": "réalisateur, scénariste et producteur mexicain",
+    "bio": "Guillermo del Toro est un réalisateur, scénariste, romancier et producteur de cinéma mexicain né le 9 octobre 1964 à Guadalajara, dans l'État de Jalisco (Mexique).\nPlusieurs de ses œuvres, qui font souvent appel à l'imaginaire du fantastique, ont reçu les louanges de la profession et de la presse, notamment le film La Forme de l'eau (2017) qui remporte le Lion d'or et l'Oscar du meilleur film, et Pinocchio (2022) qui reçoit l'Oscar, le BAFTA et le Golden Globe du meilleur film d'animation.",
+    "bioLang": "fr",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Guillermo_Del_Toro_at_53rd_Saturn_Awards_2026-01.jpg/330px-Guillermo_Del_Toro_at_53rd_Saturn_Awards_2026-01.jpg",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Guillermo_del_Toro",
+    "wikidataUrl": "https://www.wikidata.org/wiki/Q219124",
+    "filmography": [
+      {
+        "qid": "Q5303849",
+        "title": "Doña Lupe",
+        "year": 1985
+      },
+      {
+        "qid": "Q5535466",
+        "title": "Geometria",
+        "year": 1987
+      },
+      {
+        "qid": "Q1140945",
+        "title": "Cronos",
+        "year": 1992
+      },
+      {
+        "qid": "Q1423555",
+        "title": "Mimic",
+        "year": 1997
+      },
+      {
+        "qid": "Q1350521",
+        "title": "L'Échine du Diable",
+        "year": 2001
+      },
+      {
+        "qid": "Q159638",
+        "title": "Blade 2",
+        "year": 2002
+      },
+      {
+        "qid": "Q461540",
+        "title": "Hellboy",
+        "year": 2004
+      },
+      {
+        "qid": "Q216006",
+        "title": "Le Labyrinthe de Pan",
+        "year": 2006
+      },
+      {
+        "qid": "Q651196",
+        "title": "Hellboy 2",
+        "year": 2008
+      },
+      {
+        "qid": "Q1388653",
+        "title": "Pacific Rim",
+        "year": 2013
+      },
+      {
+        "qid": "Q15729025",
+        "title": "Crimson Peak",
+        "year": 2015
+      },
+      {
+        "qid": "Q26698156",
+        "title": "La Forme de l'eau",
+        "year": 2017
+      },
+      {
+        "qid": "Q82430214",
+        "title": "Nightmare Alley",
+        "year": 2021
+      },
+      {
+        "qid": "Q73895818",
+        "title": "Pinocchio",
+        "year": 2022
+      },
+      {
+        "qid": "Q124393045",
+        "title": "Frankenstein",
+        "year": 2025
+      }
+    ],
+    "matchedBy": "film"
+  },
+  "douglas sirk": {
+    "qid": "Q60858",
+    "name": "Douglas Sirk",
+    "birthYear": 1897,
+    "deathYear": 1987,
+    "description": "cinéaste germano-américain",
+    "bio": "Douglas Sirk, connu initialement sous le nom de Detlef Sierck, est un réalisateur, scénariste et metteur en scène de théâtre allemand puis américain, né le 26 avril 1897 à Hambourg (Allemagne), et mort le 14 janvier 1987 à Lugano (Suisse).\nAu cinéma, il commence sa carrière en Allemagne puis s'exile aux États-Unis en 1939, où il acquiert la nationalité américaine et modifie son nom en Douglas Sirk. À partir de 1942, il réalise à Hollywood des films historiques, des thrillers et des mélodrames pour quelques studios, dont Universal.\nConsidéré comme l'un des maîtres du mélodrame, avec John M. Stahl et Vincente Minnelli notamment, il figure parmi les cinéastes les plus importants de l'âge d'or d'Hollywood ayant influencé des cinéastes comme Jean-Luc Godard, Rainer Werner Fassbinder ou Pedro Almodóvar qui louèrent sa liberté formelle. Caractérisées par des personnages féminins forts, une utilisation exacerbée de la couleur et un sens profond des émotions humaines, des œuvres majeures comme Tout ce que le ciel permet, Écrit sur du vent, Le Temps d'aimer et le Temps de mourir (adaptation du roman d'Erich Maria Remarque) ou Mirage de la vie, pourtant méprisées à leur sortie, ont marqué l'histoire du cinéma et demeurent source d'inspiration pour de nombreux réalisateurs, fascinés, aujourd'hui encore, par ces mélodrames flamboyants.\nDouglas Sirk est le père du jeune acteur allemand Klaus Detlef Sierck (de), tué sur le front de l’Est, et l'époux en secondes noces de la comédienne allemande Hilde Jary (de), qui a abandonné son métier à la suite des lois anti juives de 1933 et 1935, puis l’a accompagné et soutenu dans tous les voyages qui ont suivi leur exil.",
+    "bioLang": "fr",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/All_That_Heaven_Allows_1955_set_photo_%28Hudson%2C_Wyman%2C_Sirk%2C_Moorehead%29.jpg/330px-All_That_Heaven_Allows_1955_set_photo_%28Hudson%2C_Wyman%2C_Sirk%2C_Moorehead%29.jpg",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Douglas_Sirk",
+    "wikidataUrl": "https://www.wikidata.org/wiki/Q60858",
+    "filmography": [
+      {
+        "qid": "Q19973838",
+        "title": "Avril, Avril !",
+        "year": 1935
+      },
+      {
+        "qid": "Q3016707",
+        "title": "La Fille des marais",
+        "year": 1935
+      },
+      {
+        "qid": "Q3502327",
+        "title": "Les Piliers de la société",
+        "year": 1935
+      },
+      {
+        "qid": "Q4626745",
+        "title": "'t Was één April",
+        "year": 1936
+      },
+      {
+        "qid": "Q1168989",
+        "title": "Du même titre",
+        "year": 1936
+      },
+      {
+        "qid": "Q16570611",
+        "title": "La Neuvième Symphonie",
+        "year": 1936
+      },
+      {
+        "qid": "Q15990753",
+        "title": "La Chanson du souvenir",
+        "year": 1937
+      },
+      {
+        "qid": "Q420232",
+        "title": "La Habanera",
+        "year": 1937
+      },
+      {
+        "qid": "Q227464",
+        "title": "Paramatta, bagne de femmes",
+        "year": 1937
+      },
+      {
+        "qid": "Q2822818",
+        "title": "Accord final",
+        "year": 1938
+      },
+      {
+        "qid": "Q1836273",
+        "title": "Boefje",
+        "year": 1939
+      },
+      {
+        "qid": "Q3138634",
+        "title": "Hitler's Madman",
+        "year": 1943
+      },
+      {
+        "qid": "Q3202752",
+        "title": "L'Aveu",
+        "year": 1944
+      },
+      {
+        "qid": "Q3474998",
+        "title": "Scandale à Paris",
+        "year": 1946
+      },
+      {
+        "qid": "Q2013855",
+        "title": "Des filles disparaissent",
+        "year": 1947
+      },
+      {
+        "qid": "Q3203606",
+        "title": "L'Homme aux lunettes d'écaille",
+        "year": 1948
+      },
+      {
+        "qid": "Q2132727",
+        "title": "Jenny, femme marquée",
+        "year": 1949
+      },
+      {
+        "qid": "Q3486667",
+        "title": "Française d'occasion",
+        "year": 1950
+      },
+      {
+        "qid": "Q3795934",
+        "title": "Le Sous-marin mystérieux",
+        "year": 1950
+      },
+      {
+        "qid": "Q3521504",
+        "title": "Eve paie sa dette",
+        "year": 1951
+      },
+      {
+        "qid": "Q18225128",
+        "title": "La Première Légion",
+        "year": 1951
+      },
+      {
+        "qid": "Q7979449",
+        "title": "Les Parents apprivoisés",
+        "year": 1951
+      },
+      {
+        "qid": "Q3517867",
+        "title": "Tempête sur la colline",
+        "year": 1951
+      },
+      {
+        "qid": "Q7044923",
+        "title": "No Room for the Groom",
+        "year": 1952
+      },
+      {
+        "qid": "Q268444",
+        "title": "Qui donc a vu ma belle ?",
+        "year": 1952
+      },
+      {
+        "qid": "Q2837478",
+        "title": "Désir de femme",
+        "year": 1953
+      },
+      {
+        "qid": "Q1026346",
+        "title": "Le Joyeux Charlatan",
+        "year": 1953
+      },
+      {
+        "qid": "Q7677730",
+        "title": "Take Me to Town",
+        "year": 1953
+      },
+      {
+        "qid": "Q1219923",
+        "title": "Le Secret magnifique",
+        "year": 1954
+      },
+      {
+        "qid": "Q628492",
+        "title": "Le Signe du païen",
+        "year": 1954
+      },
+      {
+        "qid": "Q1026372",
+        "title": "Taza, fils de Cochise",
+        "year": 1954
+      },
+      {
+        "qid": "Q2937321",
+        "title": "Capitaine Mystère",
+        "year": 1955
+      },
+      {
+        "qid": "Q1633549",
+        "title": "Tout ce que le ciel permet",
+        "year": 1955
+      },
+      {
+        "qid": "Q1774193",
+        "title": "Demain est un autre jour",
+        "year": 1956
+      },
+      {
+        "qid": "Q978520",
+        "title": "Écrit sur du vent",
+        "year": 1956
+      },
+      {
+        "qid": "Q3282372",
+        "title": "Ne dites jamais adieu",
+        "year": 1956
+      },
+      {
+        "qid": "Q1859229",
+        "title": "Les Ailes de l'espérance",
+        "year": 1957
+      },
+      {
+        "qid": "Q3799495",
+        "title": "Les Amants de Salzbourg",
+        "year": 1957
+      },
+      {
+        "qid": "Q2361938",
+        "title": "La Ronde de l'aube",
+        "year": 1958
+      },
+      {
+        "qid": "Q185834",
+        "title": "Le Temps d'aimer et le Temps de mourir",
+        "year": 1958
+      },
+      {
+        "qid": "Q373774",
+        "title": "Mirage de la vie",
+        "year": 1959
+      }
+    ],
+    "matchedBy": "film"
+  },
+  "ettore scola": {
+    "qid": "Q53037",
+    "name": "Ettore Scola",
+    "birthYear": 1931,
+    "deathYear": 2016,
+    "description": "scénariste et réalisateur italien",
+    "bio": "Ettore Scola, né le 10 mai 1931 à Trevico et mort le 19 janvier 2016 à Rome, est un réalisateur et scénariste italien.",
+    "bioLang": "fr",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ettore_Scola_%281983%29.jpg/330px-Ettore_Scola_%281983%29.jpg",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ettore_Scola",
+    "wikidataUrl": "https://www.wikidata.org/wiki/Q53037",
+    "filmography": [
+      {
+        "qid": "Q1469311",
+        "title": "Parlons femmes",
+        "year": 1964
+      },
+      {
+        "qid": "Q3821881",
+        "title": "Cent millions ont disparu",
+        "year": 1965
+      },
+      {
+        "qid": "Q3990888",
+        "title": "Thrilling",
+        "year": 1965
+      },
+      {
+        "qid": "Q2894316",
+        "title": "Belfagor le Magnifique",
+        "year": 1966
+      },
+      {
+        "qid": "Q1583832",
+        "title": "Nos héros réussiront-ils à retrouver leur ami mystérieusement disparu en Afrique ?",
+        "year": 1968
+      },
+      {
+        "qid": "Q3221644",
+        "title": "Le Commissaire Pepe",
+        "year": 1969
+      },
+      {
+        "qid": "Q679571",
+        "title": "Drame de la jalousie",
+        "year": 1970
+      },
+      {
+        "qid": "Q3284344",
+        "title": "Le Ravi",
+        "year": 1971
+      },
+      {
+        "qid": "Q1158717",
+        "title": "La Plus Belle Soirée de ma vie",
+        "year": 1972
+      },
+      {
+        "qid": "Q3998452",
+        "title": "Voyage dans le Fiat-nam",
+        "year": 1973
+      },
+      {
+        "qid": "Q991511",
+        "title": "Nous nous sommes tant aimés",
+        "year": 1974
+      },
+      {
+        "qid": "Q535295",
+        "title": "Affreux, sales et méchants",
+        "year": 1976
+      },
+      {
+        "qid": "Q3960397",
+        "title": "Mesdames et messieurs bonsoir",
+        "year": 1976
+      },
+      {
+        "qid": "Q1635122",
+        "title": "Les Nouveaux Monstres",
+        "year": 1977
+      },
+      {
+        "qid": "Q249782",
+        "title": "Une journée particulière",
+        "year": 1977
+      },
+      {
+        "qid": "Q647282",
+        "title": "La Terrasse",
+        "year": 1980
+      },
+      {
+        "qid": "Q2666822",
+        "title": "Passion d'amour",
+        "year": 1981
+      },
+      {
+        "qid": "Q598994",
+        "title": "La Nuit de Varennes",
+        "year": 1982
+      },
+      {
+        "qid": "Q1637024",
+        "title": "Le Bal",
+        "year": 1983
+      },
+      {
+        "qid": "Q19303",
+        "title": "L'addio a Enrico Berlinguer",
+        "year": 1984
+      },
+      {
+        "qid": "Q2617110",
+        "title": "Macaroni",
+        "year": 1985
+      },
+      {
+        "qid": "Q3796569",
+        "title": "Imago urbis",
+        "year": 1987
+      },
+      {
+        "qid": "Q1212325",
+        "title": "La Famille",
+        "year": 1987
+      },
+      {
+        "qid": "Q2667340",
+        "title": "Quelle heure est-il",
+        "year": 1989
+      },
+      {
+        "qid": "Q1608991",
+        "title": "Splendor",
+        "year": 1989
+      },
+      {
+        "qid": "Q1055185",
+        "title": "Le Voyage du capitaine Fracasse",
+        "year": 1990
+      },
+      {
+        "qid": "Q3848241",
+        "title": "Mario, Maria et Mario",
+        "year": 1993
+      },
+      {
+        "qid": "Q733016",
+        "title": "Le Roman d'un jeune homme pauvre",
+        "year": 1995
+      },
+      {
+        "qid": "Q1573534",
+        "title": "Le Dîner",
+        "year": 1998
+      },
+      {
+        "qid": "Q643827",
+        "title": "Concurrence déloyale",
+        "year": 2001
+      },
+      {
+        "qid": "Q4003634",
+        "title": "Un altro mondo è possibile",
+        "year": 2001
+      },
+      {
+        "qid": "Q3831150",
+        "title": "Letters from Palestine",
+        "year": 2002
+      },
+      {
+        "qid": "Q1058019",
+        "title": "Gente di Roma",
+        "year": 2003
+      },
+      {
+        "qid": "Q16539444",
+        "title": "Qu'il est étrange de s'appeler Federico",
+        "year": 2013
+      }
+    ],
+    "matchedBy": "film"
+  },
+  "gaspar noe": {
+    "qid": "Q347950",
+    "name": "Gaspar Noé",
+    "birthYear": 1963,
+    "deathYear": null,
+    "description": "producteur, réalisateur et scénariste argentin",
+    "bio": "Gaspar Noé, né Gaspare Giulio Noé le 27 décembre 1963 à Buenos Aires en Argentine, est un réalisateur, scénariste et producteur argentino-italien.\nIl est l'un des précurseurs du New French Extremism, courant cinématographique français prônant les films transgressifs et violents, aux côtés de Claire Denis et Leos Carax.",
+    "bioLang": "fr",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Gaspar_No%C3%A9_%282021%29.jpg/330px-Gaspar_No%C3%A9_%282021%29.jpg",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gaspar_No%C3%A9",
+    "wikidataUrl": "https://www.wikidata.org/wiki/Q347950",
+    "filmography": [
+      {
+        "qid": "Q2939739",
+        "title": "Carne",
+        "year": 1991
+      },
+      {
+        "qid": "Q631936",
+        "title": "Seul contre tous",
+        "year": 1998
+      },
+      {
+        "qid": "Q3488791",
+        "title": "Sodomites",
+        "year": 1998
+      },
+      {
+        "qid": "Q754745",
+        "title": "Irréversible",
+        "year": 2002
+      },
+      {
+        "qid": "Q3024743",
+        "title": "Destricted",
+        "year": 2006
+      },
+      {
+        "qid": "Q124606429",
+        "title": "SIDA",
+        "year": 2006
+      },
+      {
+        "qid": "Q2734213",
+        "title": "8",
+        "year": 2008
+      },
+      {
+        "qid": "Q18420798",
+        "title": "42 One Dream Rush",
+        "year": 2009
+      },
+      {
+        "qid": "Q1327671",
+        "title": "Enter the Void",
+        "year": 2009
+      },
+      {
+        "qid": "Q2616152",
+        "title": "7 jours à La Havane",
+        "year": 2012
+      },
+      {
+        "qid": "Q19829024",
+        "title": "Love",
+        "year": 2015
+      },
+      {
+        "qid": "Q52000412",
+        "title": "Climax",
+        "year": 2018
+      },
+      {
+        "qid": "Q63735869",
+        "title": "Lux Æterna",
+        "year": 2019
+      },
+      {
+        "qid": "Q107510866",
+        "title": "Vortex",
+        "year": 2021
+      },
+      {
+        "qid": "Q121602817",
+        "title": "Circus Maximus",
+        "year": 2023
+      }
+    ],
+    "matchedBy": "film"
+  }
+}
