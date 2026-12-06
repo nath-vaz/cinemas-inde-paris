@@ -57,3 +57,7 @@ Thème unique sombre, minimaliste, inspiré de l'univers de David Lynch : noir p
 `.github/workflows/mise-a-jour.yml` lance la collecte chaque nuit (≈ 03h30 à Paris), puis commit `data/` sur `main` s'il a changé : Vercel redéploie alors tout seul. Lancement manuel : onglet **Actions → Mise à jour des séances → Run workflow**.
 
 Le script ne perd jamais de données : une salle en échec (site en panne ou modifié) garde ses séances à venir de la veille, une salle qui passe d'un coup à zéro séance est traitée comme un échec, et l'exécution se termine alors en erreur (GitHub envoie un e-mail). Le détail par salle est dans le champ `report` de `data/showtimes.json` (`ok`, `error`, `keptPrevious`).
+
+## Contribuer
+
+Les contributions sont les bienvenues (fork + pull request) : voir [CONTRIBUTING.md](CONTRIBUTING.md). Le contexte et les règles du projet, pour Claude comme pour les humains, sont dans [CLAUDE.md](CLAUDE.md).
