@@ -68,7 +68,7 @@ export default function Carte({ cinemas, seances }: { cinemas: MapCinema[]; sean
         const icon = L.divIcon({
           className: "pin",
           html: `<span class="pin-dot" data-id="${c.id}"></span><span class="pin-label">${c.name}</span>`,
-          // Zone de toucher de 44 px ; le point lumineux (10 px) reste centré dessus.
+          // Zone de toucher de 44 px ; le point lumineux (12 px) reste centré dessus.
           iconSize: [44, 44],
           iconAnchor: [22, 22],
         });

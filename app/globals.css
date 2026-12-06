@@ -314,8 +314,10 @@ a.time:hover .h, a.time:focus-visible .h { text-decoration-color: var(--accent-t
 /* Marqueur : la zone de toucher fait 44 px, le point lumineux reste discret au centre. */
 .carte .pin { background: none; border: 0; display: grid; place-items: center; }
 .carte .pin-dot {
-  display: block; width: 10px; height: 10px; border-radius: 50%;
-  background: var(--accent); box-shadow: 0 0 0 4px rgb(184 18 27 / 0.18), 0 0 14px rgb(184 18 27 / 0.6);
+  display: block; width: 12px; height: 12px; border-radius: 50%;
+  /* Rouge vif cerné d'un anneau sombre : le point reste net sur les rues claires de la carte. */
+  background: var(--accent-text);
+  box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px rgb(224 72 78 / 0.55), 0 0 16px rgb(224 72 78 / 0.7);
   transition: transform 0.4s;
 }
 .carte .pin-label {
@@ -327,8 +329,10 @@ a.time:hover .h, a.time:focus-visible .h { text-decoration-color: var(--accent-t
 .carte .pin:hover .pin-label, .carte .pin-active .pin-label { opacity: 1; }
 .carte .pin-active .pin-dot, .carte .pin:hover .pin-dot { transform: scale(1.5); }
 .carte .leaflet-container { font: inherit; background: var(--paper); }
-/* Filtre sur chaque tuile (et non sur le calque entier, qui laissait des bandes claires). */
-.carte .tiles img { filter: invert(1) hue-rotate(180deg) grayscale(1) brightness(0.55) contrast(1.25); }
+/* Filtre sur chaque tuile (et non sur le calque entier, qui laissait des bandes claires).
+   Réglé sur le rendu réel : plus sombre (brightness 0,55), les rues et les noms de quartiers
+   disparaissaient ; plus clair (≥ 1,5), la carte devient grise et noie les points. */
+.carte .tiles img { filter: invert(1) hue-rotate(180deg) grayscale(1) brightness(1.05) contrast(1.12); }
 .carte .leaflet-container .leaflet-control-attribution { font-size: 10px; background: rgb(10 9 8 / 0.75); color: var(--ink-3); }
 .carte .leaflet-container .leaflet-control-attribution a { color: var(--ink-2); }
 .carte .leaflet-bar a, .carte .leaflet-bar a:hover { background-color: var(--card); color: var(--ink-2); border-bottom-color: var(--rule); }
