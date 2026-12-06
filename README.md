@@ -51,3 +51,9 @@ Thème unique sombre, minimaliste, inspiré de l'univers de David Lynch : noir p
 ## Réalisateurs
 
 `npm run directors` complète chaque réalisateur programmé avec une biographie (introduction de l'article Wikipédia FR, sinon EN, licence CC BY-SA, source citée sur la page) et sa filmographie datée (Wikidata, œuvres de cinéma seulement). Sans clé ni compte. Désambiguïsation : le candidat Wikidata doit avoir réalisé un film actuellement programmé, sinon porter exactement le même nom et un métier de cinéaste. Rythme limité à ~1 requête / 0,7 s (Wikidata renvoie HTTP 429 au-delà). Cache : `data/directors.json`. Page : `/realisateur/[slug]`.
+
+## Mise à jour automatique
+
+`.github/workflows/mise-a-jour.yml` lance la collecte chaque nuit (≈ 03h30 à Paris), puis commit `data/` sur `main` s'il a changé : Vercel redéploie alors tout seul. Lancement manuel : onglet **Actions → Mise à jour des séances → Run workflow**.
+
+Le script ne perd jamais de données : une salle en échec (site en panne ou modifié) garde ses séances à venir de la veille, une salle qui passe d'un coup à zéro séance est traitée comme un échec, et l'exécution se termine alors en erreur (GitHub envoie un e-mail). Le détail par salle est dans le champ `report` de `data/showtimes.json` (`ok`, `error`, `keptPrevious`).

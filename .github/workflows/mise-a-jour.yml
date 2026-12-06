@@ -1,0 +1,60 @@
+name: Mise à jour des séances
+
+# Chaque nuit : collecte des programmes, puis commit de data/ sur main si quelque chose a changé.
+# Ce commit déclenche le redéploiement automatique de Vercel.
+on:
+  schedule:
+    # 02:30 UTC = 03:30 (hiver) ou 04:30 (été) à Paris. GitHub peut retarder l'exécution de quelques minutes.
+    - cron: "30 2 * * *"
+  # Lancement à la main : onglet Actions → « Mise à jour des séances » → Run workflow.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mise-a-jour-seances
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Collecte des séances
+        id: scrape
+        # On continue même si des salles échouent : leurs anciennes séances sont conservées
+        # par le script, et l'échec est signalé à la dernière étape.
+        run: |
+          set +e
+          npm run scrape
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Publier les données si elles ont changé
+        run: |
+          if git diff --quiet -- data; then
+            echo "Aucun changement dans data/."
+            exit 0
+          fi
+          # Même identité que les commits du dépôt (celle que Vercel reconnaît).
+          git config user.name "$(git log -1 --format='%an')"
+          git config user.email "$(git log -1 --format='%ae')"
+          git add data
+          git commit -m "Mise à jour automatique des séances ($(date -u +%F))"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Signaler les salles en échec
+        if: steps.scrape.outputs.code != '0'
+        run: |
+          echo "::error::Une ou plusieurs salles n'ont pas pu être collectées (voir l'étape « Collecte des séances »). Leurs séances précédentes ont été conservées."
+          exit 1

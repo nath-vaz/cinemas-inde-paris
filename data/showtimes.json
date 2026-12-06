@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:37:43.331Z",
+  "generatedAt": "2026-12-06T10:46:28.648Z",
   "cinemas": [
     {
       "id": "champo",
@@ -221,6 +221,7 @@
   ],
   "report": [
     {
+      "cinemaId": "champo",
       "cinema": "Le Champo",
       "kind": "scare-opendata",
       "ok": true,
@@ -229,14 +230,16 @@
       "lastDay": "2026-12-17"
     },
     {
+      "cinemaId": "grand-action",
       "cinema": "Grand Action",
       "kind": "wordpress-schedule",
       "ok": true,
-      "showtimes": 56,
+      "showtimes": 55,
       "films": 26,
       "lastDay": "2027-01-03"
     },
     {
+      "cinemaId": "cineastes",
       "cinema": "Cinéma des Cinéastes",
       "kind": "cineastes-html",
       "ok": true,
@@ -245,6 +248,7 @@
       "lastDay": "2026-12-08"
     },
     {
+      "cinemaId": "studio-galande",
       "cinema": "Studio Galande",
       "kind": "monnaie-services-erakys",
       "ok": true,
@@ -253,6 +257,7 @@
       "lastDay": "2026-12-19"
     },
     {
+      "cinemaId": "studio-28",
       "cinema": "Studio 28",
       "kind": "wordpress-mec",
       "ok": true,
@@ -261,6 +266,7 @@
       "lastDay": "2026-12-08"
     },
     {
+      "cinemaId": "club-etoile",
       "cinema": "Club de l’Étoile",
       "kind": "club-etoile-html",
       "ok": true,
@@ -269,6 +275,7 @@
       "lastDay": "2027-06-05"
     },
     {
+      "cinemaId": "balzac",
       "cinema": "Le Balzac",
       "kind": "cotecine-html",
       "ok": true,
@@ -277,6 +284,7 @@
       "lastDay": "2026-12-14"
     },
     {
+      "cinemaId": "entrepot",
       "cinema": "L’Entrepôt",
       "kind": "cotecine-html",
       "ok": true,
@@ -285,6 +293,7 @@
       "lastDay": "2026-12-14"
     },
     {
+      "cinemaId": "jeu-de-paume",
       "cinema": "Jeu de Paume",
       "kind": "cotecine-html",
       "ok": true,
@@ -293,6 +302,7 @@
       "lastDay": "2026-12-15"
     },
     {
+      "cinemaId": "archipel",
       "cinema": "L’Archipel",
       "kind": "cotecine-html",
       "ok": true,
@@ -301,6 +311,7 @@
       "lastDay": "2026-12-14"
     },
     {
+      "cinemaId": "christine",
       "cinema": "Christine Cinéma Club",
       "kind": "cotecine-vad",
       "ok": true,
@@ -309,6 +320,7 @@
       "lastDay": "2026-12-15"
     },
     {
+      "cinemaId": "ecoles",
       "cinema": "Écoles Cinéma Club",
       "kind": "cotecine-vad",
       "ok": true,
@@ -317,6 +329,7 @@
       "lastDay": "2027-01-26"
     },
     {
+      "cinemaId": "filmotheque",
       "cinema": "La Filmothèque du Quartier Latin",
       "kind": "cotecine-vad",
       "ok": true,
@@ -325,6 +338,7 @@
       "lastDay": "2026-12-16"
     },
     {
+      "cinemaId": "lucernaire",
       "cinema": "Lucernaire",
       "kind": "cotecine-vad",
       "ok": true,
@@ -333,6 +347,7 @@
       "lastDay": "2027-01-31"
     },
     {
+      "cinemaId": "louxor",
       "cinema": "Le Louxor",
       "kind": "webedia-boxoffice",
       "ok": true,
@@ -341,6 +356,7 @@
       "lastDay": "2026-12-19"
     },
     {
+      "cinemaId": "3-luxembourg",
       "cinema": "Les 3 Luxembourg",
       "kind": "webedia-boxoffice",
       "ok": true,
@@ -349,6 +365,7 @@
       "lastDay": "2026-12-30"
     },
     {
+      "cinemaId": "brady",
       "cinema": "Le Brady",
       "kind": "webedia-boxoffice",
       "ok": true,
@@ -357,6 +374,7 @@
       "lastDay": "2027-01-02"
     },
     {
+      "cinemaId": "epee-de-bois",
       "cinema": "Épée de Bois",
       "kind": "webedia-boxoffice",
       "ok": true,
@@ -365,6 +383,7 @@
       "lastDay": "2026-12-30"
     },
     {
+      "cinemaId": "luminor",
       "cinema": "Luminor Hôtel de Ville",
       "kind": "webedia-boxoffice",
       "ok": true,
@@ -373,6 +392,7 @@
       "lastDay": "2026-12-15"
     },
     {
+      "cinemaId": "max-linder",
       "cinema": "Max Linder Panorama",
       "kind": "webedia-boxoffice",
       "ok": true,
@@ -381,6 +401,7 @@
       "lastDay": "2026-12-22"
     },
     {
+      "cinemaId": "nouvel-odeon",
       "cinema": "Nouvel Odéon",
       "kind": "webedia-boxoffice",
       "ok": true,
@@ -389,6 +410,7 @@
       "lastDay": "2027-01-01"
     },
     {
+      "cinemaId": "pantheon",
       "cinema": "Cinéma du Panthéon",
       "kind": "webedia-boxoffice",
       "ok": true,
@@ -397,6 +419,7 @@
       "lastDay": "2026-12-14"
     },
     {
+      "cinemaId": "saint-germain",
       "cinema": "Le Saint-Germain-des-Prés",
       "kind": "webedia-boxoffice",
       "ok": true,
@@ -405,22 +428,25 @@
       "lastDay": "2026-12-21"
     },
     {
+      "cinemaId": "5-caumartin",
       "cinema": "Les 5 Caumartin",
       "kind": "webedia-boxoffice",
       "ok": true,
-      "showtimes": 81,
+      "showtimes": 79,
       "films": 13,
       "lastDay": "2026-12-17"
     },
     {
+      "cinemaId": "7-parnassiens",
       "cinema": "Les 7 Parnassiens",
       "kind": "webedia-boxoffice",
       "ok": true,
-      "showtimes": 119,
+      "showtimes": 116,
       "films": 18,
       "lastDay": "2026-12-22"
     },
     {
+      "cinemaId": "elysees-lincoln",
       "cinema": "Élysées Lincoln",
       "kind": "webedia-boxoffice",
       "ok": true,
@@ -429,6 +455,7 @@
       "lastDay": "2026-12-13"
     },
     {
+      "cinemaId": "reflet-medicis",
       "cinema": "Reflet Médicis",
       "kind": "dulac-drupal",
       "ok": true,
@@ -437,6 +464,7 @@
       "lastDay": "2026-12-16"
     },
     {
+      "cinemaId": "arlequin",
       "cinema": "L’Arlequin",
       "kind": "dulac-drupal",
       "ok": true,
@@ -445,6 +473,7 @@
       "lastDay": "2026-12-16"
     },
     {
+      "cinemaId": "escurial",
       "cinema": "Escurial",
       "kind": "dulac-drupal",
       "ok": true,
@@ -453,6 +482,7 @@
       "lastDay": "2026-12-27"
     },
     {
+      "cinemaId": "majestic-bastille",
       "cinema": "Majestic Bastille",
       "kind": "dulac-drupal",
       "ok": true,
@@ -461,6 +491,7 @@
       "lastDay": "2026-12-17"
     },
     {
+      "cinemaId": "majestic-passy",
       "cinema": "Majestic Passy",
       "kind": "dulac-drupal",
       "ok": true,
@@ -650,25 +681,6 @@
     },
     {
       "cinemaId": "grand-action",
-      "title": "L’Âge d’or",
-      "posterUrl": "https://www.legrandaction.com/wp-content/uploads/affiche-lage-dor.jpg",
-      "director": "Bérenger Thouin",
-      "info": {
-        "year": 2026,
-        "runtime": 113,
-        "genres": [
-          "Drame FR"
-        ],
-        "synopsis": "La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle-même. Elle traverse le XXe siècle et défie son destin, depuis son enfance dans la boucherie de ses parents jusqu’à son rêve de devenir comtesse. D’une guerre à l’autre, du Paris des années folles au Brésil, son chemin croise l’Histoire et embrasse le monde, aux côtés de Guillaume de Barante et de l’intrépide Céleste.",
-        "cast": [
-          "Souheila Yacoub",
-          "Vassili Schneider",
-          "Yile Yara Vianello"
-        ]
-      }
-    },
-    {
-      "cinemaId": "grand-action",
       "title": "La Sorcière dans les airs",
       "posterUrl": "https://www.legrandaction.com/wp-content/uploads/affiche-la-sorciere-dans-les-airs.jpg",
       "director": "Max Lang, Jan Lachauer",
@@ -774,6 +786,25 @@
           "Mark Cheng",
           "Brigitte Lin Ching-hsia",
           "Sally Yeh"
+        ]
+      }
+    },
+    {
+      "cinemaId": "grand-action",
+      "title": "L’Âge d’or",
+      "posterUrl": "https://www.legrandaction.com/wp-content/uploads/affiche-lage-dor.jpg",
+      "director": "Bérenger Thouin",
+      "info": {
+        "year": 2026,
+        "runtime": 113,
+        "genres": [
+          "Drame FR"
+        ],
+        "synopsis": "La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle-même. Elle traverse le XXe siècle et défie son destin, depuis son enfance dans la boucherie de ses parents jusqu’à son rêve de devenir comtesse. D’une guerre à l’autre, du Paris des années folles au Brésil, son chemin croise l’Histoire et embrasse le monde, aux côtés de Guillaume de Barante et de l’intrépide Céleste.",
+        "cast": [
+          "Souheila Yacoub",
+          "Vassili Schneider",
+          "Yile Yara Vianello"
         ]
       }
     },
@@ -6327,48 +6358,6 @@
     },
     {
       "cinemaId": "5-caumartin",
-      "title": "Paper Tiger",
-      "posterUrl": "https://all.web.img.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
-      "director": "James Gray",
-      "info": {
-        "originalTitle": "Paper Tiger",
-        "year": 2026,
-        "runtime": 114,
-        "genres": [
-          "Thriller",
-          "Policier",
-          "Drame"
-        ],
-        "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
-        "cast": [
-          "Adam Driver",
-          "Scarlett Johansson",
-          "Miles Teller"
-        ]
-      }
-    },
-    {
-      "cinemaId": "5-caumartin",
-      "title": "Demain je tombe amoureux",
-      "posterUrl": "https://all.web.img.acsta.net/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
-      "director": "Martin Provost",
-      "info": {
-        "originalTitle": "Demain je tombe amoureux",
-        "year": 2026,
-        "runtime": 107,
-        "genres": [
-          "Comédie"
-        ],
-        "synopsis": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer.",
-        "cast": [
-          "Fabrice Luchini",
-          "Emmanuelle Devos",
-          "Chiara Mastroianni"
-        ]
-      }
-    },
-    {
-      "cinemaId": "5-caumartin",
       "title": "Il faut brûler Maman",
       "posterUrl": "https://all.web.img.acsta.net/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
       "director": "Albert Dupontel",
@@ -6429,6 +6418,28 @@
     },
     {
       "cinemaId": "5-caumartin",
+      "title": "Paper Tiger",
+      "posterUrl": "https://all.web.img.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
+      "director": "James Gray",
+      "info": {
+        "originalTitle": "Paper Tiger",
+        "year": 2026,
+        "runtime": 114,
+        "genres": [
+          "Thriller",
+          "Policier",
+          "Drame"
+        ],
+        "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
+        "cast": [
+          "Adam Driver",
+          "Scarlett Johansson",
+          "Miles Teller"
+        ]
+      }
+    },
+    {
+      "cinemaId": "5-caumartin",
       "title": "Camembert",
       "posterUrl": "https://all.web.img.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
       "director": "Matthieu Rumani, Nicolas Slomka",
@@ -6444,6 +6455,26 @@
           "Kristin Scott Thomas",
           "Alex Lutz",
           "Pascale Arbillot"
+        ]
+      }
+    },
+    {
+      "cinemaId": "5-caumartin",
+      "title": "Demain je tombe amoureux",
+      "posterUrl": "https://all.web.img.acsta.net/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
+      "director": "Martin Provost",
+      "info": {
+        "originalTitle": "Demain je tombe amoureux",
+        "year": 2026,
+        "runtime": 107,
+        "genres": [
+          "Comédie"
+        ],
+        "synopsis": "Le jour de son départ à la retraite, Émile, professeur de lettres à Dieppe, donne à ses jeunes élèves un dernier cours sur la littérature et l’amour, les encourageant à devenir les poètes de leurs propres existences. Une fois rentré chez lui, Émile découvre que sa femme l’a quitté. Le voilà contraint d’appliquer à lui-même ses propres préceptes. Trois rencontres vont alors l’aider à se réinventer.",
+        "cast": [
+          "Fabrice Luchini",
+          "Emmanuelle Devos",
+          "Chiara Mastroianni"
         ]
       }
     },
@@ -6586,23 +6617,18 @@
     },
     {
       "cinemaId": "7-parnassiens",
-      "title": "Du fioul dans les artères",
-      "posterUrl": "https://all.web.img.acsta.net/img/0e/76/0e7668d9363d3f802f54dc5dd2e92ae3.jpg",
-      "director": "Pierre Le Gall",
+      "title": "Gabin",
+      "posterUrl": "https://all.web.img.acsta.net/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
+      "director": "Maxence Voiseux",
       "info": {
-        "originalTitle": "Du fioul dans les artères",
+        "originalTitle": "Gabin",
         "year": 2026,
-        "runtime": 91,
+        "runtime": 105,
         "genres": [
-          "Drame",
-          "Romance"
+          "Documentaire"
         ],
-        "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée.",
-        "cast": [
-          "Alexis Manenti",
-          "Julian Swiezewski",
-          "Armindo Alves"
-        ]
+        "synopsis": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans.",
+        "cast": []
       }
     },
     {
@@ -6627,42 +6653,6 @@
     },
     {
       "cinemaId": "7-parnassiens",
-      "title": "Fatherland",
-      "posterUrl": "https://all.web.img.acsta.net/img/7f/46/7f464f4f65963547a0178df4eb1ea0f1.jpg",
-      "director": "Pawel Pawlikowski",
-      "info": {
-        "originalTitle": "Fatherland",
-        "year": 2026,
-        "runtime": 82,
-        "genres": [
-          "Drame"
-        ],
-        "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille.",
-        "cast": [
-          "Sandra Hüller",
-          "Hanns Zischler",
-          "August Diehl"
-        ]
-      }
-    },
-    {
-      "cinemaId": "7-parnassiens",
-      "title": "Gabin",
-      "posterUrl": "https://all.web.img.acsta.net/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
-      "director": "Maxence Voiseux",
-      "info": {
-        "originalTitle": "Gabin",
-        "year": 2026,
-        "runtime": 105,
-        "genres": [
-          "Documentaire"
-        ],
-        "synopsis": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans.",
-        "cast": []
-      }
-    },
-    {
-      "cinemaId": "7-parnassiens",
       "title": "Congo Boy",
       "posterUrl": "https://all.web.img.acsta.net/img/27/d1/27d1fc7fc7f29782118a7c970398c815.jpg",
       "director": "Rafiki Fariala",
@@ -6678,6 +6668,27 @@
           "Bradley Fiomona",
           "Dieufera Sana",
           "Hubert Ngbolo"
+        ]
+      }
+    },
+    {
+      "cinemaId": "7-parnassiens",
+      "title": "Du fioul dans les artères",
+      "posterUrl": "https://all.web.img.acsta.net/img/0e/76/0e7668d9363d3f802f54dc5dd2e92ae3.jpg",
+      "director": "Pierre Le Gall",
+      "info": {
+        "originalTitle": "Du fioul dans les artères",
+        "year": 2026,
+        "runtime": 91,
+        "genres": [
+          "Drame",
+          "Romance"
+        ],
+        "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée.",
+        "cast": [
+          "Alexis Manenti",
+          "Julian Swiezewski",
+          "Armindo Alves"
         ]
       }
     },
@@ -6700,6 +6711,26 @@
           "Adam Driver",
           "Scarlett Johansson",
           "Miles Teller"
+        ]
+      }
+    },
+    {
+      "cinemaId": "7-parnassiens",
+      "title": "Fatherland",
+      "posterUrl": "https://all.web.img.acsta.net/img/7f/46/7f464f4f65963547a0178df4eb1ea0f1.jpg",
+      "director": "Pawel Pawlikowski",
+      "info": {
+        "originalTitle": "Fatherland",
+        "year": 2026,
+        "runtime": 82,
+        "genres": [
+          "Drame"
+        ],
+        "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines. Alors que le pays est coupé en deux par la guerre froide, Thomas Mann doit également faire face aux profondes fractures au sein de sa famille.",
+        "cast": [
+          "Sandra Hüller",
+          "Hanns Zischler",
+          "August Diehl"
         ]
       }
     },
@@ -8721,18 +8752,6 @@
       "filmUrl": null,
       "posterUrl": "https://pariscinemalechampo.cineoffice.fr/img/ff/ff4db1a8-1a80-4e31-bbef-ee40d1e526b0.png",
       "director": "Jean-Paul Rappeneau",
-      "notes": []
-    },
-    {
-      "cinemaId": "grand-action",
-      "title": "L’Âge d’or",
-      "startsAt": "2026-12-06T11:45",
-      "version": "VOSF",
-      "room": "Salle 3",
-      "bookingUrl": "https://www.legrandaction.com/films/lage-dor/",
-      "filmUrl": "https://www.legrandaction.com/films/lage-dor/",
-      "posterUrl": "https://www.legrandaction.com/wp-content/uploads/affiche-lage-dor.jpg",
-      "director": "Bérenger Thouin",
       "notes": []
     },
     {
@@ -19794,30 +19813,6 @@
     },
     {
       "cinemaId": "5-caumartin",
-      "title": "Paper Tiger",
-      "startsAt": "2026-12-06T11:40",
-      "version": "VO",
-      "room": "2",
-      "bookingUrl": "https://achat.multicine.fr/cinqcaumartin/reserver/r/73991",
-      "filmUrl": null,
-      "posterUrl": "https://all.web.img.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
-      "director": "James Gray",
-      "notes": []
-    },
-    {
-      "cinemaId": "5-caumartin",
-      "title": "Demain je tombe amoureux",
-      "startsAt": "2026-12-06T11:45",
-      "version": "VF",
-      "room": "4",
-      "bookingUrl": "https://achat.multicine.fr/cinqcaumartin/reserver/r/73967",
-      "filmUrl": null,
-      "posterUrl": "https://all.web.img.acsta.net/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
-      "director": "Martin Provost",
-      "notes": []
-    },
-    {
-      "cinemaId": "5-caumartin",
       "title": "Il faut brûler Maman",
       "startsAt": "2026-12-06T11:50",
       "version": "VF",
@@ -20762,42 +20757,6 @@
       "filmUrl": null,
       "posterUrl": "https://all.web.img.acsta.net/pictures/20/09/10/17/34/3267831.jpg",
       "director": "Ida Lupino",
-      "notes": []
-    },
-    {
-      "cinemaId": "7-parnassiens",
-      "title": "Du fioul dans les artères",
-      "startsAt": "2026-12-06T11:45",
-      "version": "VF",
-      "room": "3",
-      "bookingUrl": "https://achat.multicine.fr/parnassiens/reserver/r/102647",
-      "filmUrl": null,
-      "posterUrl": "https://all.web.img.acsta.net/img/0e/76/0e7668d9363d3f802f54dc5dd2e92ae3.jpg",
-      "director": "Pierre Le Gall",
-      "notes": []
-    },
-    {
-      "cinemaId": "7-parnassiens",
-      "title": "Un bon petit soldat",
-      "startsAt": "2026-12-06T11:45",
-      "version": "VF",
-      "room": "5",
-      "bookingUrl": "https://achat.multicine.fr/parnassiens/reserver/r/102630",
-      "filmUrl": null,
-      "posterUrl": "https://all.web.img.acsta.net/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg",
-      "director": "Stéphane Brizé",
-      "notes": []
-    },
-    {
-      "cinemaId": "7-parnassiens",
-      "title": "Fatherland",
-      "startsAt": "2026-12-06T11:45",
-      "version": "VO",
-      "room": "2",
-      "bookingUrl": "https://achat.multicine.fr/parnassiens/reserver/r/102658",
-      "filmUrl": null,
-      "posterUrl": "https://all.web.img.acsta.net/img/7f/46/7f464f4f65963547a0178df4eb1ea0f1.jpg",
-      "director": "Pawel Pawlikowski",
       "notes": []
     },
     {
