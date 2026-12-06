@@ -37,7 +37,7 @@ export default async function CinemaPage({ params }: Props) {
   }
 
   return (
-    <main className="wrap">
+    <main id="contenu" className="wrap">
       <Link href="/cinemas" className="back">← Tous les cinémas</Link>
       <div className="hero" style={{ gridTemplateColumns: "1fr" }}>
         <div>
@@ -56,7 +56,7 @@ export default async function CinemaPage({ params }: Props) {
           {[...list.entries()].map(([slug, items]) => (
             <div className="row" key={slug}>
               <Link href={`/film/${slug}`} className="row-label">{title.get(slug)}</Link>
-              <div className="times">{items.map((s, i) => <TimePill key={i} s={s} />)}</div>
+              <div className="times">{items.map((s, i) => <TimePill key={i} s={s} label={`${title.get(slug)}, ${cinema.name}`} />)}</div>
             </div>
           ))}
         </section>

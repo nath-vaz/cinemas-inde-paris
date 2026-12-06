@@ -27,7 +27,7 @@ export default async function DirectorPage({ params }: Props) {
   const lifespan = d.birthYear ? `${d.birthYear}${d.deathYear ? ` – ${d.deathYear}` : ""}` : null;
 
   return (
-    <main className="wrap">
+    <main id="contenu" className="wrap">
       <Link href="/" className="back">← Toutes les séances</Link>
 
       <div className="hero director-hero">

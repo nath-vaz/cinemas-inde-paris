@@ -20,6 +20,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="fr" className={`${sans.variable} ${serif.variable}`}>
       <body>
+        <a className="skip" href="#contenu">Aller au contenu</a>
         <header className="masthead">
           <div className="wrap">
             <div>

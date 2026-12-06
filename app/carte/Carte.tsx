@@ -68,8 +68,9 @@ export default function Carte({ cinemas, seances }: { cinemas: MapCinema[]; sean
         const icon = L.divIcon({
           className: "pin",
           html: `<span class="pin-dot" data-id="${c.id}"></span><span class="pin-label">${c.name}</span>`,
-          iconSize: [14, 14],
-          iconAnchor: [7, 7],
+          // Zone de toucher de 44 px ; le point lumineux (10 px) reste centré dessus.
+          iconSize: [44, 44],
+          iconAnchor: [22, 22],
         });
         const m = L.marker(c.position, { icon, title: c.name, keyboard: true }).addTo(map);
         m.on("click", () => setSelected(c.id));
@@ -105,7 +106,7 @@ export default function Carte({ cinemas, seances }: { cinemas: MapCinema[]; sean
   const next = (selected && upcoming.get(selected)?.slice(0, NEXT_SHOWN)) || [];
 
   return (
-    <main className="carte">
+    <main id="contenu" className="carte">
       <div className="carte-map" ref={mapEl} role="application" aria-label="Carte des cinémas" />
       <aside className="carte-side">
         {current ? (

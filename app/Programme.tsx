@@ -3,17 +3,19 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { Film, Seance, SiteData } from "@/lib/data";
+import { bookingKind, roomLabel } from "@/lib/booking";
 import { addDays, dayLong, dayTab, hour, nowInParis } from "@/lib/format";
 import { Poster, TimePill } from "./ui";
 
 const PERIODS = [
-  { id: "all", label: "Toute la journée", from: "00:00" },
+  { id: "all", label: "Journée", from: "00:00" },
   { id: "aprem", label: "Après 14h", from: "14:00" },
   { id: "soir", label: "Après 18h", from: "18:00" },
 ] as const;
 type Period = (typeof PERIODS)[number]["id"];
 
 const DAYS_SHOWN = 8;
+const plural = (n: number, word: string) => `${n} ${word}${n > 1 ? "s" : ""}`;
 
 export default function Programme({ data }: { data: SiteData }) {
   // « Maintenant » n'est connu qu'au navigateur : avant, on se cale sur la première séance.
@@ -83,8 +85,21 @@ export default function Programme({ data }: { data: SiteData }) {
   };
   const filtered = voOnly || period !== "all" || cinemaIds.length > 0;
 
+  // Message d'état vide : dit précisément ce qui a été demandé, puis propose une issue.
+  const dayWord = selectedDay === today ? "aujourd’hui" : `le ${selectedDay && dayLong(selectedDay)}`;
+  const asked = [
+    voOnly && "en VO",
+    period !== "all" && PERIODS.find((p) => p.id === period)!.label.toLowerCase(),
+    cinemaIds.length > 0 && (cinemaIds.length === 1 ? "dans cette salle" : "dans ces salles"),
+  ].filter(Boolean);
+  const emptyMessage = filtered ? `Aucune séance ${asked.join(", ")} ${dayWord}.` : `Aucune séance publiée ${dayWord}.`;
+  const tomorrow = selectedDay ? addDays(selectedDay, 1) : "";
+  const canGoNext = days.includes(tomorrow);
+
   return (
-    <main>
+    <main id="contenu">
+      <a className="skip" href="#liste">Aller directement aux séances</a>
+
       <div className="days">
         <div className="wrap days-row" role="group" aria-label="Choisir un jour">
           {days.map((d) => (
@@ -97,36 +112,34 @@ export default function Programme({ data }: { data: SiteData }) {
 
       <div className="wrap">
         <div className="filters">
-          <div className="filter-group">
-            <button className="chip" aria-pressed={voOnly} onClick={() => setVoOnly((v) => !v)}>VO uniquement</button>
-          </div>
-          <div className="filter-group" role="group" aria-label="Horaire">
+          <div className="seg seg-period" role="group" aria-label="Moment de la journée">
             {PERIODS.map((p) => (
               <button key={p.id} className="chip" aria-pressed={period === p.id} onClick={() => setPeriod(p.id)}>
                 {p.label}
               </button>
             ))}
           </div>
-          <div className="filter-group">
-            <button
-              className="chip"
-              aria-expanded={showCinemas}
-              aria-controls="cinema-panel"
-              aria-pressed={cinemaIds.length > 0}
-              onClick={() => setShowCinemas((v) => !v)}
-            >
-              {cinemaIds.length ? `${cinemaIds.length} salle${cinemaIds.length > 1 ? "s" : ""}` : "Toutes les salles"} {showCinemas ? "▴" : "▾"}
-            </button>
-          </div>
-          <div className="filter-group" role="group" aria-label="Affichage">
-            <span className="filter-label">Vue</span>
-            <button className="chip" aria-pressed={view === "films"} onClick={() => setView("films")}>Par film</button>
-            <button className="chip" aria-pressed={view === "horaires"} onClick={() => setView("horaires")}>Par horaire</button>
-          </div>
+          <button
+            className="chip toggle"
+            aria-pressed={voOnly}
+            aria-label="Version originale uniquement"
+            onClick={() => setVoOnly((v) => !v)}
+          >
+            VO
+          </button>
+          <button
+            className="chip"
+            aria-expanded={showCinemas}
+            aria-controls="cinema-panel"
+            data-active={cinemaIds.length > 0}
+            onClick={() => setShowCinemas((v) => !v)}
+          >
+            Salles{cinemaIds.length > 0 ? ` (${cinemaIds.length})` : ""} <span aria-hidden="true">{showCinemas ? "▴" : "▾"}</span>
+          </button>
         </div>
 
         {showCinemas && (
-          <div id="cinema-panel" className="cinema-panel">
+          <div id="cinema-panel" className="cinema-panel" onKeyDown={(e) => e.key === "Escape" && setShowCinemas(false)}>
             {byArrondissement.map(([arr, list]) => (
               <div className="arr" key={arr} role="group" aria-label={`Paris ${arr}`}>
                 <span className="arr-label">{arr}</span>
@@ -139,48 +152,74 @@ export default function Programme({ data }: { data: SiteData }) {
                 </div>
               </div>
             ))}
-            {cinemaIds.length > 0 && (
-              <button className="link-btn" onClick={() => setCinemaIds([])}>Toutes les salles</button>
-            )}
+            <div className="panel-foot">
+              {cinemaIds.length > 0 ? (
+                <button className="link-btn" aria-label="Effacer la sélection de salles" onClick={() => setCinemaIds([])}>Effacer</button>
+              ) : (
+                <span />
+              )}
+              <button className="chip chip-primary" onClick={() => setShowCinemas(false)}>
+                {visible.length > 0 ? `Voir ${plural(visible.length, "séance")}` : "Aucune séance · fermer"}
+              </button>
+            </div>
           </div>
         )}
 
         <h1 className="day-title">{selectedDay === today ? "Aujourd’hui, " : ""}{selectedDay && dayLong(selectedDay)}</h1>
-        <p className="summary">
-          {visible.length} séance{visible.length > 1 ? "s" : ""} · {byFilm.length} film{byFilm.length > 1 ? "s" : ""}
-          {now && selectedDay === now.day ? " à venir" : ""}
-        </p>
+        <div className="list-head">
+          <p className="summary" aria-live="polite">
+            {plural(visible.length, "séance")} · {plural(byFilm.length, "film")}
+            {now && selectedDay === now.day ? " à venir" : ""}
+          </p>
+          <div className="seg seg-view" role="group" aria-label="Affichage">
+            <button className="chip" aria-pressed={view === "films"} onClick={() => setView("films")}>Films</button>
+            <button className="chip" aria-pressed={view === "horaires"} onClick={() => setView("horaires")}>Horaires</button>
+          </div>
+        </div>
 
         {visible.length === 0 ? (
-          <div className="empty">
-            <p>Aucune séance ne correspond{filtered ? " à ces filtres" : " pour ce jour"}.</p>
-            <p className="summary">Certains cinémas publient leur programme le mardi pour la semaine suivante.</p>
-            {filtered && <button className="chip" onClick={reset}>Effacer les filtres</button>}
+          <div className="empty" role="status">
+            <p className="empty-title">{emptyMessage}</p>
+            {!filtered && <p className="summary">Les cinémas publient leur programme semaine par semaine, souvent le mardi.</p>}
+            <div className="empty-actions">
+              {filtered && <button className="chip chip-primary" onClick={reset}>Effacer les filtres</button>}
+              {canGoNext && <button className="chip" onClick={() => setDay(tomorrow)}>Voir {dayLong(tomorrow)}</button>}
+            </div>
           </div>
         ) : view === "films" ? (
-          <ul className="films">
+          <ul className="films" id="liste" tabIndex={-1}>
             {byFilm.map(([slug, venues]) => (
               <FilmRow key={slug} film={films.get(slug)!} venues={venues} cinemaName={(id) => cinemas.get(id)?.name ?? id} />
             ))}
           </ul>
         ) : (
-          <div>
-            {visible.map((s, i) => (
-              <div className="slot" key={i}>
-                <span className="slot-hour">{hour(s.startsAt)}</span>
-                <div>
-                  <Link href={`/film/${s.filmSlug}`} className="slot-film">{films.get(s.filmSlug)?.title}</Link>
-                  <div className="slot-where">
-                    {cinemas.get(s.cinemaId)?.name}
-                    {s.version && ` · ${s.version}`}
-                    {s.notes.length > 0 && ` · ${s.notes.join(", ")}`}
+          <div id="liste" tabIndex={-1}>
+            {visible.map((s, i) => {
+              const film = films.get(s.filmSlug);
+              const cinema = cinemas.get(s.cinemaId);
+              const kind = s.bookingUrl ? bookingKind(s.bookingUrl) : null;
+              const meta = [cinema?.name, s.version, roomLabel(s.room), ...s.notes].filter(Boolean).join(" · ");
+              return (
+                <div className="slot" key={i}>
+                  <span className="slot-hour">{hour(s.startsAt)}</span>
+                  <div>
+                    <Link href={`/film/${s.filmSlug}`} className="slot-film">{film?.title}</Link>
+                    <div className="slot-where">{meta}</div>
                     {s.bookingUrl && (
-                      <> · <a href={s.bookingUrl} target="_blank" rel="noopener noreferrer">Réserver</a></>
+                      <a
+                        className="book"
+                        href={s.bookingUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Réserver ${film?.title}, ${hour(s.startsAt)}, ${cinema?.name}${kind === "cinema" ? " (page du film sur le site du cinéma)" : ""}, s’ouvre dans un nouvel onglet`}
+                      >
+                        {kind === "cinema" ? "Voir sur le site du cinéma" : "Réserver"} <span aria-hidden="true">↗</span>
+                      </a>
                     )}
                   </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         )}
 
@@ -211,13 +250,13 @@ function FilmRow({ film, venues, cinemaName }: { film: Film; venues: Map<string,
             film.runtime && `${Math.floor(film.runtime / 60)}h${String(film.runtime % 60).padStart(2, "0")}`,
           ]
             .filter(Boolean)
-            .join(" · ") || " "}
+            .join(" · ") || " "}
         </p>
         {[...venues.entries()].map(([cinemaId, seances]) => (
           <div className="venue" key={cinemaId}>
             <Link href={`/cinema/${cinemaId}`} className="venue-name">{cinemaName(cinemaId)}</Link>
             <div className="times">
-              {seances.map((s, i) => <TimePill key={i} s={s} />)}
+              {seances.map((s, i) => <TimePill key={i} s={s} label={`${film.title}, ${cinemaName(cinemaId)}`} />)}
             </div>
           </div>
         ))}

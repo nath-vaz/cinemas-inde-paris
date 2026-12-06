@@ -39,7 +39,7 @@ export default async function FilmPage({ params }: Props) {
   const venueCount = new Set(seances.filter((s) => s.filmSlug === slug).map((s) => s.cinemaId)).size;
 
   return (
-    <main className="wrap">
+    <main id="contenu" className="wrap">
       <Link href="/" className="back">← Toutes les séances</Link>
       <div className="hero">
         <Poster film={film} />
@@ -81,7 +81,7 @@ export default async function FilmPage({ params }: Props) {
           {[...venues.entries()].map(([cinemaId, list]) => (
             <div className="row" key={cinemaId}>
               <Link href={`/cinema/${cinemaId}`} className="row-label">{name.get(cinemaId)}</Link>
-              <div className="times">{list.map((s, i) => <TimePill key={i} s={s} />)}</div>
+              <div className="times">{list.map((s, i) => <TimePill key={i} s={s} label={`${film.title}, ${name.get(cinemaId)}`} />)}</div>
             </div>
           ))}
         </section>
